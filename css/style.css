@@ -34,7 +34,7 @@ body {
 }
 
 .img{
-    background-image: url('./foto.jpeg');
+    background-image: url('..//img/foto.jpeg');
     height: 120px;
     width: 120px;
     background-size: cover;
